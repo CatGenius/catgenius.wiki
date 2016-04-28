@@ -1,4 +1,4 @@
-  * [CatGenius]
+  * CatGenius
   * [Manuals]
     * [CatGeniusUsersManual CatGenius User's Manual]
     * [GenieDiagManual GenieDiag Manual]
