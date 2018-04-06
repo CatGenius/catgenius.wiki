@@ -8,13 +8,15 @@ CatGenius is alternative firmware the CatGenie 120 self-cleaning litter box.
 
 No affinity with software development? Or looking for a fully reversible alternative? Then **CartridgeGenius** may be a better alternative for you. Please check it out here: [CartridgeGenius](http://cartridgegenius.com/)
 
-![](https://raw.githubusercontent.com/CatGenius/catgenius/master/documentation/catgenie120/Exterior.jpg)
+http://catgenius.googlecode.com/svn/wiki/images/apresence/catgenie_p0wned.png'>http://catgenius.googlecode.com/svn/wiki/images/apresence/catgenie_p0wned_800.png' />
 
 Don't just own your CatGenie; p0wn it!
 ## The box
 
 The CatGenie is a brilliant product every (house) cat owner has dreamed of for a long time; It's a fully automated self-washing litter box. It is connected to water, electricity and the sewer - just like a laundry machine or a dishwasher - and it cleans itself with water and soap. It uses washable plastic granules as litter, to make your feline friend feel right at home and to relief you from lugging around bags of dusty clay.
-http://catgenius.googlecode.com/svn/trunk/documentation/catgenie120/Exterior.jpg' />
+
+[[https://raw.githubusercontent.com/CatGenius/catgenius/master/documentation/catgenie120/Exterior.jpg]]
+
 The washing program first scoops out the solids. After that it washes the granules with water and soap, using the waste water to flush out the grounded down solids. At the end it will dry the plastic granules and level them to a smooth surface, readying the box for it's next visit.
 It can operate on a timer, to wash itself 1, 2, 3 or 4 times a day. Or it can be operated in cat activation mode. In this mode it will detect the presence of a cat and start washing a couple of minutes after the cat has finished it's business. Naturally washing will not start if the box is occupied, regardless of the mode.
 
