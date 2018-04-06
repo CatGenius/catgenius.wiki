@@ -1,10 +1,8 @@
 [Home](https://github.com/CatGenius/catgenius/wiki)<br>
-***
 **Manuals**<br>
 [CatGenius User's Manual](https://github.com/CatGenius/catgenius/wiki/CatGenius-User's-Manual)<br>
 GenieDiagManual GenieDiag Manual<br>
 [IO Tester Manual](https://github.com/CatGenius/catgenius/wiki/IO-Tester-utility)<br>
-***
 **How to's**<br>
 Getting at the processing unit<br>
 Programming the Firmware<br>
@@ -12,17 +10,13 @@ Adding a Serial Port<br>
 Adding Bluetooth<br>
 Installing Gardena Quick Connect<br>
 Customizing the Code<br>
-***
 **Knowledge Base**<br>
 How the water sensor works<br>
 The dim LED problem<br>
 LitterLanguage<br>
-***
 **History**<br>
 Release History<br>
-***
 **Support**<br>
 [Google Group](https://groups.google.com/forum/#!forum/catgenius)<br>
-***
 **Links**<br>
 [CartridgeGenius](http://cartridgegenius.com/)<br>
