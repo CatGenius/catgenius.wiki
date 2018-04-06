@@ -1,5 +1,5 @@
 [Home](https://github.com/CatGenius/catgenius/wiki)<br>
-### Manuals<br>
+**Manuals**<br>
 [CatGenius User's Manual](https://github.com/CatGenius/catgenius/wiki/CatGenius-User's-Manual)<br>
 GenieDiagManual GenieDiag Manual<br>
 [IO Tester Manual](https://github.com/CatGenius/catgenius/wiki/IO-Tester-utility)<br>
