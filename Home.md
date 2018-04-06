@@ -38,9 +38,9 @@ _"CatGenie can't run without SaniSolution, like a car can't run without petrol."
 
 This project is developing alternative firmware for the CatGenie model 120 and model 60 automated cat toilets.
 
-http://www.youtube.com/watch?feature=player_embedded&v=DJySHraGGL8' target='_blank'>http://img.youtube.com/vi/DJySHraGGL8/0.jpg' width='425' height=344 />
+[![CatGenius full wash cycle](http://img.youtube.com/vi/DJySHraGGL8/0.jpg)](http://www.youtube.com/watch?v=DJySHraGGL8 "CatGenius full wash cycle")
 
-http://www.youtube.com/watch?feature=player_embedded&v=Yx5zOR2LaMY' target='_blank'>http://img.youtube.com/vi/Yx5zOR2LaMY/0.jpg' width='425' height=344 />
+[![CatGenius menu modes](http://img.youtube.com/vi/Yx5zOR2LaMY/0.jpg)](http://www.youtube.com/watch?v=Yx5zOR2LaMY "CatGenius menu modes")
 
 Please be patient; this project is still a work in progress. But I'm sure that with your help we can make it a wealthy source of information, open to the public.
 
