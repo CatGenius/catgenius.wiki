@@ -4,7 +4,7 @@
 [GenieDiag Manual](https://github.com/CatGenius/catgenius/wiki/GenieDiag-Manual)<br>
 [IO Tester Manual](https://github.com/CatGenius/catgenius/wiki/IO-Tester-utility)<br>
 **How to's**<br>
-Getting at the processing unit<br>
+[How to open the Processing Unit](https://github.com/CatGenius/catgenius/wiki/How-to-open-the-Processing-Unit)<br>
 Programming the Firmware<br>
 Adding a Serial Port<br>
 Adding Bluetooth<br>
