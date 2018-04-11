@@ -2,12 +2,16 @@
 Besides my CatGenius upgraded box, I also have two standard boxes, for reference and just to accommodate our guys in case CatGenius fails. Two days ago one standard box started giving me the three beep salute. I cleaned the light guide, but to no avail. The beeping is scaring away the cats, so when I came home tonight I decided to diagnose the problem.
 
 # The IR LED
-As explained on another page in this group, the water sensor uses an IR emitter to determine if the maximum level of water has been reached. It also explains that detection is caused by a lack of reflection in the light pipe. The three beep salute means that the box thinks it cannot drain the water. But with the water already gone, this situation could be considered a false positive. So something else be causing the lacking reflection.
+As explained on another page on this wiki, the water sensor uses an IR emitter to determine if the maximum level of water has been reached. It also explains that detection is caused by a lack of reflection in the light pipe. The three beep salute means that the box thinks it cannot drain the water. But with the water already gone, this situation could be considered a false positive. So something else be causing the lacking reflection.
 
-In a thread on http://www.litterbox-central.com/litter-box/post19929.html'>litterbox-central.com somebody suggested a burned out LED and a user named ku4zs made pictures of his complaining box. I decided to do the same, using a decent Panasonic Full HD camcorder (camcorders tend to be a bit more sensitive to IR) and I took the following picture of my working box's IR LED:
-http://catgenius.googlecode.com/svn/wiki/images/led_new.jpg' />
+In a thread on [litterbox-central.com](http://www.litterbox-central.com/litter-box/post19929.html) somebody suggested a burned out LED and a user named ku4zs made pictures of his complaining box. I decided to do the same, using a decent Panasonic Full HD camcorder (camcorders tend to be a bit more sensitive to IR) and I took the following picture of my working box's IR LED:
+
+[[https://raw.githubusercontent.com/CatGenius/catgenius/master/documentation/wiki/led_new.jpg]]
+
 Next I took a picture of my faulty box's IR LED:
-http://catgenius.googlecode.com/svn/wiki/images/led_broken.jpg' />
+
+[[https://raw.githubusercontent.com/CatGenius/catgenius/master/documentation/wiki/led_broken.jpg]]
+
 That's quite a difference! The light conditions of the environment are almost similar, see the identical whiteness of the box's bottom. The angles are not quite similar: For the second picture I had to more the camera a bit to catch the extra light from the reflector as well. Under similar angles, the second photo would be even worse.
 
 LEDs usually don't burn out slowly, that's mentioned in the forum as well. But this one is! A faulty power supply was suggested, but in that case the other LEDs on the control panel would fade along with it, which they don't. Not too mention that the difference in voltage to cause a difference like this would probably prevent the micro controller from running at all.
