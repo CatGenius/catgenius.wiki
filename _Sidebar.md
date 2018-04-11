@@ -5,7 +5,7 @@
 [IO Tester Manual](https://github.com/CatGenius/catgenius/wiki/IO-Tester-utility)<br>
 **How to's**<br>
 [How to open the Processing Unit](https://github.com/CatGenius/catgenius/wiki/How-to-open-the-Processing-Unit)<br>
-Programming the Firmware<br>
+[How to flash the Firmware](https://github.com/CatGenius/catgenius/wiki/How-to-flash)<br>
 Adding a Serial Port<br>
 Adding Bluetooth<br>
 Installing Gardena Quick Connect<br>
