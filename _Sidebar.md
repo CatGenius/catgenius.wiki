@@ -1,7 +1,7 @@
 [Home](https://github.com/CatGenius/catgenius/wiki)<br>
 **Manuals**<br>
 [CatGenius User's Manual](https://github.com/CatGenius/catgenius/wiki/CatGenius-User's-Manual)<br>
-GenieDiagManual GenieDiag Manual<br>
+[GenieDiag Manual](https://github.com/CatGenius/catgenius/wiki/GenieDiag-Manual)<br>
 [IO Tester Manual](https://github.com/CatGenius/catgenius/wiki/IO-Tester-utility)<br>
 **How to's**<br>
 Getting at the processing unit<br>
