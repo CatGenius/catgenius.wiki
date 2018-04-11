@@ -8,7 +8,7 @@ CatGenius is alternative firmware the CatGenie 120 self-cleaning litter box.
 
 No affinity with software development? Or looking for a fully reversible alternative? Then **CartridgeGenius** may be a better alternative for you. Please check it out here: [CartridgeGenius](http://cartridgegenius.com/)
 
-http://catgenius.googlecode.com/svn/wiki/images/apresence/catgenie_p0wned.png'>http://catgenius.googlecode.com/svn/wiki/images/apresence/catgenie_p0wned_800.png' />
+[[https://raw.githubusercontent.com/CatGenius/catgenius/master/documentation/wiki/catgenie_p0wned_800.png]]
 
 Don't just own your CatGenie; p0wn it!
 ## The box
