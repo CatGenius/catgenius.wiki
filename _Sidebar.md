@@ -11,7 +11,7 @@
 Installing Gardena Quick Connect<br>
 Customizing the Code<br>
 **Knowledge Base**<br>
-How the water sensor works<br>
+[How the water sensor works](https://github.com/CatGenius/catgenius/wiki/How-the-water-sensor-works)<br>
 [The dim LED watersensor problem](https://github.com/CatGenius/catgenius/wiki/The-dim-LED-watersensor-problem)<br>
 [LitterLanguage](https://github.com/CatGenius/catgenius/wiki/LitterLanguage)<br>
 **History**<br>
