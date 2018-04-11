@@ -8,7 +8,7 @@
 [How to flash the Firmware](https://github.com/CatGenius/catgenius/wiki/How-to-flash)<br>
 [How to add a serial port](https://github.com/CatGenius/catgenius/wiki/How-to-add-a-serial-port)<br>
 [How to add Bluetooth](https://github.com/CatGenius/catgenius/wiki/How-to-add-Bluetooth)<br>
-Installing Gardena Quick Connect<br>
+[How to install Gardena Quick Connect](https://github.com/CatGenius/catgenius/wiki/How-to-install-Gardena-Quick-Connect)<br>
 Customizing the Code<br>
 **Knowledge Base**<br>
 [How the water sensor works](https://github.com/CatGenius/catgenius/wiki/How-the-water-sensor-works)<br>
