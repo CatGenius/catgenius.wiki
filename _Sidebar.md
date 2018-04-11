@@ -7,7 +7,7 @@
 [How to open the Processing Unit](https://github.com/CatGenius/catgenius/wiki/How-to-open-the-Processing-Unit)<br>
 [How to flash the Firmware](https://github.com/CatGenius/catgenius/wiki/How-to-flash)<br>
 [How to add a serial port](https://github.com/CatGenius/catgenius/wiki/How-to-add-a-serial-port)<br>
-Adding Bluetooth<br>
+[How to add Bluetooth](https://github.com/CatGenius/catgenius/wiki/How-to-add-Bluetooth)<br>
 Installing Gardena Quick Connect<br>
 Customizing the Code<br>
 **Knowledge Base**<br>
