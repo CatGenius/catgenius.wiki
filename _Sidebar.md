@@ -13,7 +13,7 @@ Customizing the Code<br>
 **Knowledge Base**<br>
 How the water sensor works<br>
 [The dim LED watersensor problem](https://github.com/CatGenius/catgenius/wiki/The-dim-LED-watersensor-problem)<br>
-LitterLanguage<br>
+[LitterLanguage](https://github.com/CatGenius/catgenius/wiki/LitterLanguage)<br>
 **History**<br>
 Release History<br>
 **Support**<br>
