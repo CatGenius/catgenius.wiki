@@ -108,7 +108,7 @@ https://github.com/CatGenius/catgenius/tree/a5
 ### Binaries
 [catgenius_A04.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A04.hex)
 ### Sources
-No tag
+https://github.com/CatGenius/catgenius/tree/988e56083b9781ecd4158757bf98ed66ec8a5084
 ### Summary
 * Debug output added to user interface and litter language
 * Mode saved and restored from EEPROM
@@ -121,7 +121,7 @@ No tag
 ### Binaries
 [catgenius_A03.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A03.hex)
 ### Sources
-No tag
+https://github.com/CatGenius/catgenius/tree/fadc85c3e819f30895c7e2cf6cf85b351a48dc6e
 ### Summary
 * Tools added
 * Water sensor handled by litterlanguage.c
