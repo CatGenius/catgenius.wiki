@@ -2,10 +2,10 @@
 
 Beta releases are not full featured, but they will clean your box and will generally not make a mess.
 
-## 2013-01-01 Beta release B04
-(SVN https://code.google.com/p/catgenius/source/detail?r=238'>r238, tag http://code.google.com/p/catgenius/source/browse/#svn%2Ftags%2Fb04'>b04)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B04_16f1939.hex'>catgenius_B04_16f1939.hex
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B04_16f877a.hex'>catgenius_B04_16f877a.hex
+## 2013-01-01 Beta release B04 (svn r238)
+### Binaries
+[catgenius_B04_16f1939.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B04_16f1939.hex)<br>
+[catgenius_B04_16f877a.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B04_16f877a.hex)
 ### Summary
 * Outputs controlled through latch registers to prevent PIC read-modify-write corruption (16F1939 only).
 * Command-line command gpio logging output per pin and with pin name.
@@ -27,9 +27,9 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B04_16f877a.h
 * Fixed ACKSTAT bug in i2c_write.
 * Fixed box state deterioration from 'wet' to 'messy' by starting of a clean-up cycle.
 
-## 2010-10-02 Beta release B03b
-(SVN https://code.google.com/p/catgenius/source/detail?r=132'>r132, no tag)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B03b.hex'>catgenius_B03b.hex
+## 2010-10-02 Beta release B03b (svn r132)
+### Binaries
+[catgenius_B03b.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B03b.hex)
 ### Summary
 * Water sensor algorithm improved to reduce ticking and isolated to a separate file.
 * Extra time stamps added to logging.
@@ -39,9 +39,9 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B03b.hex'>cat
 * Fixed resetting of seconds prescaler when setting RTC.
 * Newline added after fill/drain logging
 
-## 2010-09-06 Beta release B03
-(SVN https://code.google.com/p/catgenius/source/detail?r=124'>r124, tag http://code.google.com/p/catgenius/source/browse/#svn%2Ftags%2Fb03'>b03)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B03.hex'>catgenius_B03.hex
+## 2010-09-06 Beta release B03 (svn r124)
+### Binaries
+[catgenius_B03.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B03.hex)
 ### Summary
 * Washing program debug information replaced with timing related debug information
 * Missing rtc.c added, erroneous rtc.h.bak removed
@@ -54,16 +54,16 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B03.hex'>catg
 * Diagrams updated (and repository test from new Windows 7 installation)
 * Key lock state saved and restored in/from non-volatile memory
 
-## 2010-06-02 Beta release B02
-(SVN https://code.google.com/p/catgenius/source/detail?r=112'>r112, tag http://code.google.com/p/catgenius/source/browse/#svn%2Ftags%2Fb02'>b02)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B02.hex'>catgenius_B02.hex
+## 2010-06-02 Beta release B02 (svn r112)
+### Binaries
+[catgenius_B02.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B02.hex)
 ### Summary
 * Holding start button at power-up forces a cleanup cycle in dry mode
 * Water sensor muted by turning off the LED instead of sourcing OpAmp inpute
 
-## 2010-05-31 Beta release B01
-(SVN https://code.google.com/p/catgenius/source/detail?r=109'>r109, tag http://code.google.com/p/catgenius/source/browse/#svn%2Ftags%2Fb01'>b01)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B01.hex'>catgenius_B01.hex
+## 2010-05-31 Beta release B01 (svn r109)
+### Binaries
+[catgenius_B01.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B01.hex)
 ### Summary
 * Reject programs not beginning with a LitterLanguage CMD_START
 * Exported litterlanguage_stop
@@ -81,9 +81,9 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B01.hex'>catg
 
 Alpha releases are posted here for reference only and are not recommended to be used.
 
-## 2010-05-18 Alpha release A05
-(SVN https://code.google.com/p/catgenius/source/detail?r=98'>r98, no tag)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A05.hex'>catgenius_A05.hex
+## 2010-05-18 Alpha release A05 (svn r98)
+### Binaries
+[catgenius_A05.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A05.hex)
 ### Summary
 * Debug prints added to user interface
 * Water sensor algo changed to maximized waiting.
@@ -92,9 +92,9 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A05.hex'>catg
 * Dosage pump getter function added.
 * Cat sensor debouncing fixed.
 
-## 2010-05-05 Alpha release A04
-(SVN https://code.google.com/p/catgenius/source/detail?r=91'>r91, no tag)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A04.hex'>catgenius_A04.hex
+## 2010-05-05 Alpha release A04 (svn r91)
+### Binaries
+[catgenius_A04.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A04.hex)
 ### Summary
 * Debug output added to user interface and litter language
 * Mode saved and restored from EEPROM
@@ -103,9 +103,9 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A04.hex'>catg
 * Sorted out cartridge dumps
 * New tag dumps added, including maintenance cartridge.
 
-## 2010-04-11 Alpha release A03
-(SVN https://code.google.com/p/catgenius/source/detail?r=86'>r86, no tag)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A03.hex'>catgenius_A03.hex
+## 2010-04-11 Alpha release A03 (svn r86)
+### Binaries
+[catgenius_A03.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A03.hex)
 ### Summary
 * Tools added
 * Water sensor handled by litterlanguage.c
@@ -113,9 +113,9 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A03.hex'>catg
 * Water timeouts handled differently
 * Electronic diagrams updated
 
-## 2010-04-03 Alpha release A02
-(SVN https://code.google.com/p/catgenius/source/detail?r=80'>r80, no tag)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A02.hex'>catgenius_A02.hex
+## 2010-04-03 Alpha release A02 (svn r80)
+### Binaries
+[catgenius_A02.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A02.hex)
 ### Summary
 * Overflow bug in LitterLanguage program counter fixed
 * Cat detection dependent program improved.
@@ -126,9 +126,9 @@ http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A02.hex'>catg
 * Fixed initial state of buttons
 * Return flags filled out
 
-## 2010-03-16 Alpha release A01
-(SVN https://code.google.com/p/catgenius/source/detail?r=73'>r73, no tag)
-http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A01.hex'>catgenius_A01.hex
+## 2010-03-16 Alpha release A01 (svn r73)
+### Binaries
+[catgenius_A01.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_A01.hex)
 ### Summary
 * Programming cable photos added.
 * ID restored for tag dump 3
