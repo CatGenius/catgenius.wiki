@@ -33,7 +33,7 @@ https://github.com/CatGenius/catgenius/tree/b04
 ### Binaries
 [catgenius_B03b.hex](http://code.google.com/p/catgenius/downloads/detail?name=catgenius_B03b.hex)
 ### Sources
-No tag
+https://github.com/CatGenius/catgenius/tree/9301e7fb22e0195421650553c593e0589d90d892
 ### Summary
 * Water sensor algorithm improved to reduce ticking and isolated to a separate file.
 * Extra time stamps added to logging.
