@@ -5,11 +5,16 @@ Additionally, the serial port will give you access to more advanced features of 
 
 # The Port
 
-The micro controller used (http://code.google.com/p/catgenius/source/browse/trunk/documentation/catgenie120/electronics/components/PIC16F877a.pdf'>PIC16F877a.pdf) offers a Universal Asynchronous Receiver/Transmitter (UART), know to most of us a serial port or COM port. The CatGenie controller board already has traces that lead the pins of this interface to a connector. However, this connector was not mounted while assembling the board. Many manufacturers do this because their production type is mostly just an evolved prototype and to save costs they can simply leave off the components not used for normal operation.
+The micro controllers used, [PIC16F877A](https://github.com/CatGenius/catgenius/blob/master/documentation/catgenie120/electronics/components/PIC16F877a.pdf) and [PIC16F1939](https://github.com/CatGenius/catgenius/blob/master/documentation/catgenie120/electronics/components/PIC16F1939.pdf), offer a Universal Asynchronous Receiver/Transmitter (UART), know to most of us a serial port or COM port. The CatGenie controller board already has traces that lead the pins of this interface to a connector. However, this connector was not mounted while assembling the board. Many manufacturers do this because their production type is mostly just an evolved prototype and to save costs they can simply leave off the components not used for normal operation.
 
 On our board the UART signals are available on non-mounted connector J18. The meaning of each pin is even silk screened on the board:
-
-PinSignalFunction 1 GND Ground 2 Tx Data transmit 3 Rx Data receive 4 5v Power supply
+```
+Pin  Signal  Function
+1    GND     Ground
+2    Tx      Data transmit
+3    Rx      Data receive
+4    5v      Power supply
+```
 To most of us familiar with serial ports, these signals will look familiar.
 
 # TTL
@@ -28,12 +33,14 @@ Please note that the range between -3v and 3v is not covered. A signal within th
 
 # The level shifter
 
-Circuits that convert one type of signaling level into another type are commonly referred to as level shifters. A very common one is made by http://www.maxim-ic.com/quick_view2.cfm/qv_pk/1798'>Maxim under the type number MAX232, but other manufactures offer similar circuits as well. Using the application note diagram in the data sheet you can build your level shifter with very few extra external components.
+Circuits that convert one type of signaling level into another type are commonly referred to as level shifters. A very common one is made by Maxim under the type number [MAX232](http://www.maxim-ic.com/quick_view2.cfm/qv_pk/1798), but other manufactures offer similar circuits as well. Using the application note diagram in the data sheet you can build your level shifter with very few extra external components.
 But since we're not the first ones who need to solve this problem, many ready made boards are on the market, all at a price too low to switch on the soldering iron for:
 
-Futurlec
-Sparcfun
-Acroname When you buy a ready made converter, be sure to get a 5 volt version. There are also 3.3 volt and even 1.8 volt version available, but those will not work and will probably be damaged when connected.
+* Futurlec
+* Sparcfun
+* Acroname
+
+When you buy a ready made converter, be sure to get a 5 volt version. There are also 3.3 volt and even 1.8 volt version available, but those will not work and will probably be damaged when connected.
 
 # Connecting the converter
 
@@ -45,11 +52,11 @@ So the best thing to do is to to check the datasheet of the integrated circuit u
 # Connecting it to your computer
 
 The serial port as described above can be connected to a regular PC directly using a straight (not cross) cable with a male and a female 9-pin D-connector. This cable can easily be as long as 15 meters, but in that case it may be a better idea to use a serial port over Ethernet extender.
-I have very good experiences with the http://www.netmedia.com/siteplayer/telnet/index.html'>NetMedia SitePlayer. The charming part of those is that they are in fact TelNet servers, so they are compatible to a board range of telnet programs. But they can also be used in conjunction with a Windows driver that just adds an extra serial port to your computer. A development suit is available for these as well, so it could even be turned into a stand alone CatGenius server with a website on it to configure and control it.
+I have very good experiences with the [NetMedia SitePlayer](http://www.netmedia.com/siteplayer/telnet/index.html). The charming part of those is that they are in fact TelNet servers, so they are compatible to a broad range of telnet programs. But they can also be used in conjunction with a Windows driver that just adds an extra serial port to your computer. A development suit is available for these as well, so it could even be turned into a stand alone CatGenius server with a website on it to configure and control it.
 
 # Receiving the data
 
-Now the CatGenius is connected to your computer, all you need is a serial terminal emulation program to read the data from the serial port, display it on your screen and optionally save it to a file. Windows has a - somewhat dated - standard program for this on board: Hyperterm. Alternatively you can use free and better alternatives as http://ttssh2.sourceforge.jp'>Teraterm, http://www.putty.org'>Putty or http://www.extraputty.com'>ExtraPutty, which I like the best.
+Now CatGenius is connected to your computer, all you need is a serial terminal emulation program to read the data from the serial port, display it on your screen and optionally save it to a file. Windows has a - somewhat dated - standard program for this on board: Hyperterm. Alternatively you can use free and better alternatives as [Putty](http://www.putty.org), [ExtraPutty](http://www.extraputty.com/) or [Tera Term](http://ttssh2.sourceforge.jp).
 
 # Communication parameters
 
