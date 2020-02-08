@@ -15,7 +15,7 @@ Customizing the Code<br>
 [The dim LED watersensor problem](https://github.com/CatGenius/catgenius/wiki/The-dim-LED-watersensor-problem)<br>
 [LitterLanguage](https://github.com/CatGenius/catgenius/wiki/LitterLanguage)<br>
 **History**<br>
-[Release History](https://github.com/CatGenius/catgenius/wiki/Release-History)<br>
+[Release History](https://github.com/CatGenius/catgenius/releases)<br>
 **Support**<br>
 [Google Group](https://groups.google.com/forum/#!forum/catgenius)<br>
 **Links**<br>
