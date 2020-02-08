@@ -48,7 +48,7 @@ Please note for mode 1...4 that a washing cycle is skipped if no cat was detecte
 Please note for mode 5...9 that instead of being lit, the Cat LED can also blink. A 50/50 blink pattern indicates a cat is currently being detected. A 80/20 blink pattern indicates that a cat has been detected and that a cycle is pending.
 
 ### Idle
-When no program is running, pressing the setup button shortly cycles through the modes above, resetting the time if a timer mode is selected. A long press of the setup button will be ignored. Pressing the start button shortly will start a scoop-only cycle. A long press will start a full washing cycle. This will not influence the timer for mode 1...4, but the next timer cycle may be skipped if no cat was detected since the manual cycle finished. Neither will it influence the interval for full-wash/scoop-only ratio for mode 6...8.
+When no program is running, pressing the setup button shortly cycles through the modes above, resetting the time if a timer mode is selected. A long press of the setup button will be ignored. Pressing the start button shortly will start a full washing cycle. A long press will start a scoop-only cycle. This will not influence the timer for mode 1...4, but the next timer cycle may be skipped if no cat was detected since the manual cycle finished. Neither will it influence the interval for full-wash/scoop-only ratio for mode 6...8.
 
 ### Running
 If a program is running, the setup button behaves the same as if the box were in idle.
